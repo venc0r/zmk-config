@@ -4,11 +4,16 @@ manifest:
       url-base: https://github.com/zmkfirmware
     - name: rschenk
       url-base: https://github.com/rschenk
+    - name: venc0r
+      url-base: https://github.com/venc0r
   projects:
     - name: zmk
       remote: zmkfirmware
       revision: v0.3
       import: app/west.yml
+    - name: mnhttn48-unibody
+      remote: venc0r
+      revision: main
     - name: zmk-keyboard-re-gret
       remote: rschenk
       revision: v0.3

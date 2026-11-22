@@ -45,5 +45,8 @@ include:
     shield: re-gret
 
   - board: xiao_ble
+    shield: mnhttn48_unibody
+
+  - board: xiao_ble
     shield: settings_reset
 

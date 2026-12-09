@@ -44,7 +44,7 @@ include:
   - board: seeeduino_xiao_ble
     shield: re-gret
 
-  - board: xiao_ble
+  - board: seeeduino_xiao_ble
     shield: mnhttn48_unibody
 
   - board: xiao_ble

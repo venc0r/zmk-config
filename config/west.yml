@@ -11,7 +11,7 @@ manifest:
       remote: zmkfirmware
       revision: v0.3
       import: app/west.yml
-    - name: mnhttn48-unibody
+    - name: mnhttn44-unibody
       remote: venc0r
       revision: main
     - name: zmk-keyboard-re-gret

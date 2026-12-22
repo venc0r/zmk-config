@@ -22,14 +22,6 @@
     quick-tap-ms = <200>;
 };
 / {
-    chosen {
-      zmk,battery = &vbatt;
-    };
-
-    vbatt: vbatt {
-        compatible = "zmk,battery-nrf-vddh";
-    };
-
     conditional_layers {
         compatible = "zmk,conditional-layers";
         tri_layer {
